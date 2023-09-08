@@ -15,5 +15,5 @@ Syntax for TOC:
 
 | s. no | date | names |
 --- | --- | --
-| 1 | 5/2/23 | rosy |
+| 1 | 5/2/23 | Rosy |
 
