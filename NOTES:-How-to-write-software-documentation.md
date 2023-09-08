@@ -13,7 +13,11 @@ Syntax for TOC:
 --- |--- |--- | --
 | col 1 text | co1 2 text | col 3 text | col 4 text |
 
-| s. no | date | names |
+# Annual competition
+## Names of the Contestants
+| s. no | events | names |
 --- | --- | --
-| 1 | 5/2/23 | Rosy |
-
+| 1 | arts | Rosy |
+| 2 | Dancing | Sarah |
+| 3 | Singing | Riya |
+| 4 | Drama | Sam |
