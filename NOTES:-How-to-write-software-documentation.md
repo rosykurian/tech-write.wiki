@@ -36,8 +36,11 @@
 # My mail id:
 [rosyangeline@yahoo.co.in](mailto:rosyangline@yahoo.o.in)
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=K04dVbytJmE&t">
-         <img src="https://img.youtube.com/vi/v=K04dVbytJmE&t" style="width:100%;">
+
+
+#syntax for youtube link:<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
+
