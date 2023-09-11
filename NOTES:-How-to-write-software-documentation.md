@@ -1,3 +1,11 @@
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=rdYcdn2LD08">
+         <img src="https://img.youtube.com/vi/rdYcdn2LD08/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
+
 # Table of Contents
 1. [Syntax for Tabular Column](#Syntax-for-Tabular-Column)
 2. [Names of the Contestants](#names-of-the-Contestants)
