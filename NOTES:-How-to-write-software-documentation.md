@@ -44,7 +44,9 @@
       </a>
 </div>
 
-#syntax for youtube link:<div align="left">
+#syntax for youtube link:
+
+<div align="left">
       <a href="https://www.youtube.com/watch?v=0IQozBD0xOg">
          <img src="https://img.youtube.com/vi/0IQozBD0xOg/0.jpg" style="width:100%;">
       </a>
