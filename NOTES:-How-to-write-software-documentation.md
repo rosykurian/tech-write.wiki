@@ -1,9 +1,16 @@
+# Table of Contents
+1. [Syntax for Tabular Column](#Syntax-for-Tabular-Column)
+2. [Names of the Contestants](#names-of-the-Contestants)
+3. [My mail id](#my-mail-id)
+
+
+
 # Heading
 ## Heading
 ### Heading
 
 
-Syntax for TOC:
+## Syntax for Tabular column:
 
 | col1 | col2 | col3 |
 --- |--- |--
@@ -22,4 +29,5 @@ Syntax for TOC:
 | 3 | Singing | Riya |
 | 4 | Drama | Sam |
 
+# My mail id:
 [rosyangeline@yahoo.co.in](mailto:rosyangline@yahoo.o.in)
